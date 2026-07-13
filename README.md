@@ -1,4 +1,4 @@
-# 💎 SplitGlass — Premium Glassmorphic Expense Sharing App
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://aravind-aariv-splitglass.netlify.app)\n\n# 💎 SplitGlass — Premium Glassmorphic Expense Sharing App
 
 SplitGlass is a production-ready, highly aesthetic expense-sharing web application inspired by Splitwise. It features a modern decoupled architecture, robust client-side state caching, and a premium glassmorphic UI.
 
